@@ -1,0 +1,17 @@
+{
+  "number": 361,
+  "name": "ngo-donation-monitor",
+  "title": "NGO Donation Monitor",
+  "niche": "transparent donation allocation and impact evidence",
+  "target_user": "NGO coordinators",
+  "primary_skill": "Python allocation modeling",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "monitor a stream of records and surface threshold changes for transparent donation allocation and impact evidence.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain ngo-donation addresses transparent donation allocation and impact evidence; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 37,
+  "workflow_index": 1
+}
